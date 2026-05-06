@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Growth Hackers</title>
+<style>
+body {font-family: Arial; margin:0; scroll-behavior:smooth;}
+nav {position:fixed; top:0; width:100%; background:#111; padding:10px;}
+nav a {color:#fff; margin:10px; text-decoration:none;}
+section {padding:60px 20px; height:8vh;}
+table {width:100%; border-collapse:collapse;}
+th, td {border:1px solid #ccc; padding:10px; text-align:center;}
+.counter {font-size:30px; color:#28a745;}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#stats">Stats</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h1>Growth Hackers</h1>
+  <p>Your Digital Marketing Partner</p>
+</section>
+
+<section id="services">
+  <h2>Service Packages</h2>
+  <table>
+    <tr><th>Plan</th><th>Price</th><th>Features</th></tr>
+    <tr><td>Basic</td><td>$99</td><td>SEO</td></tr>
+    <tr><td>Pro</td><td>$199</td><td>SEO + Ads</td></tr>
+    <tr><td>Premium</td><td>$299</td><td>All Services</td></tr>
+  </table>
+</section>
+
+<section id="stats">
+  <h2>Our Impact</h2>
+  <div class="counter" id="clients">0</div>
+  <p>Happy Clients</p>
+</section>
+
+<section id="contact">
+  <h2>Newsletter Signup</h2>
+  <input type="email" placeholder="Enter email">
+  <button>Subscribe</button>
+</section>
+
+<script>
+let count = 0;
+let target = 500;
+let counter = document.getElementById("clients");
+
+let interval = setInterval(() => {
+  count++;
+  counter.innerText = count;
+  if(count >= target) clearInterval(interval);
+}, 10);
+</script>
+
+</body>
+</html>
